@@ -1,3 +1,6 @@
+/* MabOS: colors from MabOS's theme, see mabos/colors.js */
+@import url("colors.css");
+
 * {
 	-webkit-millennium: 1;
 }

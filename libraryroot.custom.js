@@ -1,3 +1,10 @@
+// MabOS: colors from MabOS's theme (mabos/colors.js), and Steam's and the theme's hardcoded colors
+// mapped onto them (mabos/remap.js)
+import('./mabos/colors.js')
+    .catch(error => console.error('[mabos-minimal-dark] Colors import:', error));
+import('./mabos/remap.js')
+    .catch(error => console.error('[mabos-minimal-dark] Remap import:', error));
+
 /*
  * Injection de la prévisualisation des options dans
  * les paramètres de Millennium de Minimal.

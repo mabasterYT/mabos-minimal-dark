@@ -2581,14 +2581,14 @@
 	"Steam-WebKit": "webkit.css",
 	"UseDefaultPatches": true,
 
-	"author": "SaiyajinK",
-	"description": "Highly customizable dark minimalist skin for Steam.",
-	"name": "Minimal Dark",
+	"author": "SaiyajinK, MabOS",
+	"description": "Highly customizable dark minimalist skin for Steam. MabOS's fork: in the colors of MabOS's theme.",
+	"name": "Minimal Dark (MabOS)",
 	"version": "6.6.0",
 
 	"github": {
-		"owner": "SaiyajinK",
-		"repo_name": "Minimal-Dark-for-Steam"
+		"owner": "mabasterYT",
+		"repo_name": "mabos-minimal-dark"
 	},
   
 	"discord_support": {
