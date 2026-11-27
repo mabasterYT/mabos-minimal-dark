@@ -2030,6 +2030,14 @@ img._3PXcvKt0U1PJ2DAM8I5lLx {
     background: var(--minimal_dark_less_white) !important;
 }
 
+/* The achievements page (Library › a game › Achievements) opens over the game's blurred art: Steam
+   paints it with --color-greyneutral-4, which is see-through here, so it gets the theme's own
+   opaque panel color (MabOS) */
+.HruWVPwIDh2FFOOH7OiSs ._3wZikWklEMl4xapKRF27D_,
+.HruWVPwIDh2FFOOH7OiSs .gioyPMOZttYFcnmgLnsWf>div {
+    background-color: var(--minimal_dark_blacker_alt) !important;
+}
+
 /* Achievements filters and summary */
 body:has(.gioyPMOZttYFcnmgLnsWf) [role="listbox"]:has(._3xFYpKNlOZ6xjQ529ZgRbr) {
     background: var(--minimal_dark_blacker_alt) !important;
